@@ -1,12 +1,24 @@
 {
   "name": "ktextextractor",
   "author": "kriaiss",
-  "version": "1.0.1",
-  "description": "text extractor using system frameworks",
+  "version": "1.0.2",
+  "ktools_version": "2.0.0",
+  "description": "offline screen region text recognition to clipboard",
+  "readme": "screen region ocr tool that captures any area on your display and copies recognized text to the clipboard.\n\n**highlights:**\n- **offline multilingual ocr**: recognizes printed text locally across 9 languages (`english`, `russian`, `simplified chinese`, `spanish`, `german`, `french`, `italian`, `japanese`, `korean`)\n- **instant clipboard copy**: press `opt+cmd+x` (customizable), select an area with text, and paste the extracted result immediately\n\n**requires:** macos screen recording permission · **dependencies:** `pyobjc-framework-vision`",
+  "preview": "ktextextractor_dark.png",
+  "screenshots": [
+    "ktextextractor_dark.png",
+    "ktextextractor_light.png"
+  ],
   "dependencies": [
-    "pyobjc-framework-cocoa",
-    "pyobjc-framework-quartz",
-    "pyobjc-framework-vision",
-    "pyqt6"
-  ]
+    "pyobjc-framework-vision"
+  ],
+  "hotkeys": {
+    "extract_text": {
+      "label": "extract text",
+      "hotkey": "opt+cmd+x",
+      "callback": "extract_text"
+    }
+  },
+  "preserve": []
 }
